@@ -2,6 +2,14 @@
 # yarn lockfile v1
 
 
+"@ampproject/remapping@^2.3.0":
+  version "2.3.0"
+  resolved "https://registry.yarnpkg.com/@ampproject/remapping/-/remapping-2.3.0.tgz#ed441b6fa600072520ce18b43d2c8cc8caecc7f4"
+  integrity sha512-30iZtAPgz+LTIYoeivqYo853f02jBYSd5uGnGpkFV0M3xOt9aN73erkgYAmZU43x4VfqcnLxW9Kpg3R5LC4YYw==
+  dependencies:
+    "@jridgewell/gen-mapping" "^0.3.5"
+    "@jridgewell/trace-mapping" "^0.3.24"
+
 "@cacheable/memory@^2.2.0":
   version "2.2.0"
   resolved "https://registry.yarnpkg.com/@cacheable/memory/-/memory-2.2.0.tgz#72aeb8b051f6d597d10ac8595b94ad8302bd2239"
@@ -222,6 +230,18 @@
   resolved "https://registry.yarnpkg.com/@keyv/serialize/-/serialize-1.1.1.tgz#0c01dd3a3483882af7cf3878d4e71d505c81fc4a"
   integrity sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==
 
+"@mdsvex/parse@1.2.0":
+  version "1.2.0"
+  resolved "https://registry.yarnpkg.com/@mdsvex/parse/-/parse-1.2.0.tgz#3612291795087170ff57c8c6dec5b58780cded69"
+  integrity sha512-I9OrivpH9aGrLVC+Psnb+YURockep6E47LmgHZ+OtPOfujHkt+gmCw25ceuDsn2dfZgZDDOI1NyoZaqJR2bCGA==
+
+"@mdsvex/render@1.2.0":
+  version "1.2.0"
+  resolved "https://registry.yarnpkg.com/@mdsvex/render/-/render-1.2.0.tgz#c333729fc85a26149eb09b8d3f080a21464b8e5c"
+  integrity sha512-tU2ye1bfQETBWuoUayhvslEp+NwLtCwHvIYmZpHAEcR7Vx/XHQ5MOnJ5hBKx4TPqBcLqeOAtZ1Gvx1AWM7w+eQ==
+  dependencies:
+    "@mdsvex/parse" "1.2.0"
+
 "@napi-rs/wasm-runtime@1.2.6":
   version "1.2.6"
   resolved "https://registry.yarnpkg.com/@napi-rs/wasm-runtime/-/wasm-runtime-1.2.6.tgz#bc856c4ab60cd9c6c8e4432b5d6f50ceba0ca8f4"
@@ -409,10 +429,10 @@
   resolved "https://registry.yarnpkg.com/@sveltejs/acorn-typescript/-/acorn-typescript-1.0.13.tgz#8c7c3cc7014e212f2e8fccee0159dbecfe602405"
   integrity sha512-wgKggnhZVL9Bfx1OaKKTrYY9BFRk6C8UAkQNUcIv1+llzYrIqy+RZm5HPKzn0NpEBvTVhTqB4kQyllZywsRBRQ==
 
-"@sveltejs/adapter-auto@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@sveltejs/adapter-auto/-/adapter-auto-8.0.1.tgz#ff1be25f96340e904b8f596fecd1c20f9e37cd71"
-  integrity sha512-JXpRDJy/HxzhZsGS68C/SZ8BlndsfcGf/0X73WB05DAQJMR4Vi6k0hBYT+ZPgPxU4L0+G+irAHPN05YNCCGszA==
+"@sveltejs/adapter-auto@^9.0.0":
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/@sveltejs/adapter-auto/-/adapter-auto-9.0.0.tgz#babb9c80f1c6bb717493a3367e1d0afbc86e4007"
+  integrity sha512-AV89HWxrAWoT6/TmuALWcLookGPmIsv1mDIxKORRvf0fjHWr9qX753FU/xPFh9fsmF84abrvK79Czr5HmIIPhw==
 
 "@sveltejs/adapter-static@^4.0.1":
   version "4.0.1"
@@ -556,6 +576,222 @@
     "@tailwindcss/oxide" "4.3.5"
     tailwindcss "4.3.5"
 
+"@twinkleplop/annotation@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/annotation/-/annotation-0.1.10.tgz#ef52fc7dc2649003805d42349a802a1e923bffbb"
+  integrity sha512-oJh5i/DGiio3t98e6059yuRom14XzdA8nYzFjvicWf8xCrGrq6Rs49ABg2UGF9oz+3c7gd5bQtnalKiKeZfLpQ==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/bash@0.1.10", "@twinkleplop/bash@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/bash/-/bash-0.1.10.tgz#129c657a3e5eca5935e6152338e36c1452010ed6"
+  integrity sha512-l07rw+wyWy91QpPWiKY/80S/uEQH/GsglexfJv0rdYxA93OImWu/hnx/sIJkFyGN2arsz58GiAw7U40jxHm53Q==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/c@0.2.4", "@twinkleplop/c@^0.2.4":
+  version "0.2.4"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/c/-/c-0.2.4.tgz#11638e4bae7ae1d3961cd56564b9824adfd84d6c"
+  integrity sha512-51vh5DzfaUnYuTNxvmPIq5NvDmFkY/BVcDyF33VsPNiwVegMs84Se/8gkhbt/olgbzz58SpJwH2k4deRNr4eDQ==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/core@0.4.1", "@twinkleplop/core@^0.4.1":
+  version "0.4.1"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/core/-/core-0.4.1.tgz#6787ec1ac5938f8afa19abfab868f92e5684b84c"
+  integrity sha512-NOErtBHmvj2HHQZut5auMTiPRNQO5/FO6IUtVunoRiaPV6bSmO+DYUPwo2AJck6NnaH9/iteD9uk8Pt1Liso8w==
+
+"@twinkleplop/cpp@^0.2.4":
+  version "0.2.4"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/cpp/-/cpp-0.2.4.tgz#10b78b9e9df5d775e55f013e4dff61dd033fad7a"
+  integrity sha512-4Byuj/nzljBS3e5cTAnrBvMsnfoSy2OCFya2QzQo1FhBWpI6nyO79/1dCjdo9PVXfu+vTjtvepz4f3alSyB+FA==
+  dependencies:
+    "@twinkleplop/c" "0.2.4"
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/css@0.1.10", "@twinkleplop/css@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/css/-/css-0.1.10.tgz#4acc5d20cee26f6c2b30ef6c4fc3475ab174ca8c"
+  integrity sha512-WKJ6jWbjoN6j9+ZMYR1HipkoQdxKf822NBeZIs8FlihN7moAo21oa80hW0MK0RB2/MuBs7AH40eG90BCVo7OzQ==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/diff@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/diff/-/diff-0.1.10.tgz#7d3dbbead29aad121555b81d1f69f586d58b57a2"
+  integrity sha512-3QfEps3yWSHk+BkwWRSXsVjH6Anu8zh9+TCIw5z/3wU1v0azVbBxjcTTVlUjLsWPatqDXlJ7m3xYM43bweuGqg==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/dockerfile@^0.2.4":
+  version "0.2.4"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/dockerfile/-/dockerfile-0.2.4.tgz#cb99327ba0d113654b98e37e23e3f3c53c83edd3"
+  integrity sha512-Ub+XeqSJHKe1C3dgfaCMuI5C4Pz7d8r1h1e3XNq9a7xEZsZWDfJ27MkefHU7QivAUXPywEkcJk5dk9nFv8+8DQ==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/dotenv@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/dotenv/-/dotenv-0.1.10.tgz#7dd9d5db1fee741bd638cb91df6e2b71de63a94d"
+  integrity sha512-mqYUtuMlBtoPfrtMH2xy8FFQkEmqur1olSWFQitt919QWBBiIPu+xlA0vY2S70yFTWzyRmsN27LOddugNiWU6A==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/go@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/go/-/go-0.1.10.tgz#4e5182312e1d0242c664583aec62524080680a56"
+  integrity sha512-6bI3IMgUiYqxq1KDCTGvt2sWKLFUOi2M1pvkdc2nA99PHM+n30Eei6GG2EjXSMLxgI2xJfMXkjElnEsIxyI/pA==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/graphql@^0.2.4":
+  version "0.2.4"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/graphql/-/graphql-0.2.4.tgz#23dd2597cd7f6574c1481571955d2d1ff438a8cc"
+  integrity sha512-KjamCthjFxBdPTeAhlVUcOO71QFLwLQuHa7aCI8b8rZk2lzepqQgdHWwplRmk0pRnqiKcwfYzHcaJO17UU/gmA==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/html@0.1.10", "@twinkleplop/html@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/html/-/html-0.1.10.tgz#716963140c23a3b51427c67b04e1dbd5382ca570"
+  integrity sha512-lJcIkpptTyXZTgGBQG4zIb367RikwfZ6jboA0/TiJcDn8htMpS0AyvUbe7c4j4p2h8/jdrrUBMseHoyQx+EPsA==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+    "@twinkleplop/css" "0.1.10"
+    "@twinkleplop/javascript" "0.1.10"
+
+"@twinkleplop/http@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/http/-/http-0.1.10.tgz#c40d8f876d483c4ba402c702635847bca2190b8d"
+  integrity sha512-kMM9+XNnwfDzpoYIo/Z/sFgbiR2sxtEboByhmCZkf80xt3JZC6vZ2D2TBV7Bp4qKFoIQBntZ3CQCysUkWxKETg==
+  dependencies:
+    "@twinkleplop/bash" "0.1.10"
+    "@twinkleplop/core" "0.4.1"
+    "@twinkleplop/html" "0.1.10"
+    "@twinkleplop/javascript" "0.1.10"
+    "@twinkleplop/json" "0.1.10"
+
+"@twinkleplop/ini@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/ini/-/ini-0.1.10.tgz#4e7e146c917cb28e447f8b53541b5c6b587c0c87"
+  integrity sha512-joyM8iXkem5mNwxNzLWk28dzv2n37+Rxuday4/3RR9eEzgh4/N3nPYU52iIW2xFgmy4y9cUnooFDRXSqxWAUnQ==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/javascript@0.1.10", "@twinkleplop/javascript@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/javascript/-/javascript-0.1.10.tgz#9e956c24ec648f653765220843356a59109267cf"
+  integrity sha512-H9z7NuWdurIlWi2tIwfYq2WIBeHMx6fGdOCx3NRHCXJm/XltZJfb6t5bg+ZpaoqzAKSR0SSG9MOKwP8Prg7P8Q==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+    "@twinkleplop/css" "0.1.10"
+    "@twinkleplop/html" "0.1.10"
+
+"@twinkleplop/json@0.1.10", "@twinkleplop/json@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/json/-/json-0.1.10.tgz#901f8a32b08f42611bfdf8749fe099bba4a8bf5d"
+  integrity sha512-Ho7SPOy4JA6upxl5+I6Z1HD3czQXVLgO0MjdDohcC3BF/lvCtBFdlohqOLVG4VH57jVTO8Ncv/LqN+sg9nQOuA==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/jsonc@^0.1.7":
+  version "0.1.7"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/jsonc/-/jsonc-0.1.7.tgz#c188b1acf555042a6b32f846cedbf116d13d9fe1"
+  integrity sha512-zZZ5Emvzm+JRNPbj2BVRzEaDc+AHv/0ksRme+GY6bSjEKU6rogjybYuSBJXUmW9mblMF6EgVsHJxms8HqSR1NA==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/markdown-core@^0.3.1":
+  version "0.3.1"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/markdown-core/-/markdown-core-0.3.1.tgz#d32b103e3fde6bea07b0b5a9c755718f8be1d618"
+  integrity sha512-xuMZCmx+HC5/yKKORt15YHNZChYhrgi1vSlui8x8JCUj86mq6p9amVGERP43ezDdhBUm9be2MzorD5i3GyyEMg==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/markdown@^0.2.4":
+  version "0.2.4"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/markdown/-/markdown-0.2.4.tgz#4c18f6991980efde94de68466f3fab117492b3c2"
+  integrity sha512-INVYyFG6p0rT0MwqixJl/tKzAs1DdDaU2cJER9y4kUCCw8ucdleUBoS0dSjffn5cweoOBZkqEqKQ0yD+gYnpsA==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/powershell@^0.2.4":
+  version "0.2.4"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/powershell/-/powershell-0.2.4.tgz#23b2ab7c0052bc2f794253705dde7144201a06af"
+  integrity sha512-akjpP5IIbaQHWkmVRs9lQfaIKXNBcwHi5BCBJjsyDGQiCdRB8db0vadZrJKMjUvv5Ck1Et5r1tyn5/QyjqCRhg==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/python@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/python/-/python-0.1.10.tgz#465e7410e13c431eb54e82a472b9306c496069b7"
+  integrity sha512-LMn9Ihp2mO9hxYgbaDDOcbsf0P5QjzZq9SJOrMv+Rvzz1eUWm5vJu77XFhBXk7/idOUuJPQuv16jsmG4/V3Oxg==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/rust@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/rust/-/rust-0.1.10.tgz#d1ce172cddf2ba573670f95f96b59a6506dbe8fe"
+  integrity sha512-kKj3FBJXQPxI22LIe1RGSoeLzVwd1z6UBUBaj2DZSp5W/oDS9av5FEGIETkvQSQYRJFSmCOa9BuSvht60FHeAA==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/shellsession@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/shellsession/-/shellsession-0.1.10.tgz#d0db98f780335cba6e42c50de0cb93cc629c41db"
+  integrity sha512-g6zJmrGY91YWF1Pp+klv7jXkLUJ2NSWQJANST9bPDyOdYQoNUWhYsQlDnyzhVgrGtUqjlCSnlI8U+PWPr9ERsw==
+  dependencies:
+    "@twinkleplop/bash" "0.1.10"
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/sql@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/sql/-/sql-0.1.10.tgz#0675db02fae142f33de4bc347f4a457dc61b3b57"
+  integrity sha512-AJs+Y42wB/8bTlEw7lGleqGLrQyG+zyWfuxkIBCn6+xxyvPH5nZAzhRbBFj1VmfKaHOilPhGw+KArnaSkwQeeg==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/svelte@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/svelte/-/svelte-0.1.10.tgz#ffbed6d4fb2965a15e49e1b6f2f3e82598de27c1"
+  integrity sha512-b8Ecob+Wj3G//wcSHQGr1yNCchIO5bXKjv0uUBsKZaFQ37cXXDrg1GGaHoaK58jP/DteQa/CULEjrLkqD4uIHQ==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+    "@twinkleplop/css" "0.1.10"
+    "@twinkleplop/javascript" "0.1.10"
+
+"@twinkleplop/toml@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/toml/-/toml-0.1.10.tgz#7fac965cdddec71ebe9039e3d6cf6572b2b1bf2c"
+  integrity sha512-2CCsbVgChGRngJwPimiTRq/Y5oRAr42umCbfJr5w7TKXobXVYHEjSXp2y95qOr4YzQFNJjnFTK3aklLD0dZp2w==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
+"@twinkleplop/tsx@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/tsx/-/tsx-0.1.10.tgz#14846986b2c3e9464786c5c1009e2f0f72fe290d"
+  integrity sha512-EDAN/RRsYFtas6fD7MwZujpIzPWlkb4bEnSUsMraxysqgu61WE3gLKj/L+3NC/fWi2QjHFQa7b9KNNo5akY+cw==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+    "@twinkleplop/javascript" "0.1.10"
+    "@twinkleplop/typescript" "0.1.10"
+
+"@twinkleplop/typescript@0.1.10", "@twinkleplop/typescript@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/typescript/-/typescript-0.1.10.tgz#adca7fdc6f9cad51eca991db36af2a8929d025b2"
+  integrity sha512-B8nt+6mO2jOvoIquYb3QJpEnJIbDg4hQx3vNlD9HriVmQ7Re6qHoBx2Cn+OrRuGG3VMJlg73beYhfrjQKy+H7Q==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+    "@twinkleplop/javascript" "0.1.10"
+
+"@twinkleplop/yaml@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@twinkleplop/yaml/-/yaml-0.1.10.tgz#bdfb9aefbfc99145e41ca25de538bcb6861f3f59"
+  integrity sha512-5XbRZa9A+CDsm72e8hQRgocByIviVLzYCw+FVj028UPeOaAXUDJbDNyS/iMPnYVVcA1XgwVX0vL8h/BDRUFvEw==
+  dependencies:
+    "@twinkleplop/core" "0.4.1"
+
 "@tybys/wasm-util@^0.10.3":
   version "0.10.4"
   resolved "https://registry.yarnpkg.com/@tybys/wasm-util/-/wasm-util-0.10.4.tgz#3e85ecb266f9d1722250e89bc69528615720b154"
@@ -585,7 +821,7 @@
   resolved "https://registry.npmjs.org/@types/json-schema/-/json-schema-7.0.15.tgz"
   integrity sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==
 
-"@types/mdast@^4.0.0", "@types/mdast@^4.0.4":
+"@types/mdast@^4.0.0":
   version "4.0.4"
   resolved "https://registry.npmjs.org/@types/mdast/-/mdast-4.0.4.tgz"
   integrity sha512-kGaNbPh1k7AFzgpud/gMdvIm5xuECykRR+JnWKQno9TAXVa6WIVCGTPvYGekIDL4uwCZQSYbUxNBSb1aUo79oA==
@@ -603,11 +839,6 @@
   version "3.0.3"
   resolved "https://registry.npmjs.org/@types/unist/-/unist-3.0.3.tgz"
   integrity sha512-ko/gIFJRv177XgZsZcBwnqJN5x/Gien8qNOn0D5bQU/zAzVf9Zt3BlcUiLqhV9y4ARk0GbT3tnUiPNgnTXzc/Q==
-
-"@types/unist@^2.0.0", "@types/unist@^2.0.2", "@types/unist@^2.0.3":
-  version "2.0.11"
-  resolved "https://registry.npmjs.org/@types/unist/-/unist-2.0.11.tgz"
-  integrity sha512-CmBKiL6NNo/OqgmMn95Fk9Whlp2mtvIv+KNpQKN2F4SjvrEesubTRWGYSg+BnWZOnlCaSTU1sMpsBOzgbYhnsA==
 
 "@typescript-eslint/eslint-plugin@8.73.0":
   version "8.73.0"
@@ -860,6 +1091,11 @@ enhanced-resolve@^5.24.5:
   dependencies:
     graceful-fs "^4.2.4"
     tapable "^2.3.3"
+
+es-module-lexer@^1.6.0:
+  version "1.7.0"
+  resolved "https://registry.yarnpkg.com/es-module-lexer/-/es-module-lexer-1.7.0.tgz#9159601561880a85f2734560a9099b2c31e5372a"
+  integrity sha512-jEQoCwk8hyb2AZziIOLhDqpm5+2ww5uIE6lkO/6jcOCusfk6LhMHpXXfBLXTZ7Ydyt0j4VoUQv6uGNYbdW+kBA==
 
 escape-string-regexp@^4.0.0:
   version "4.0.0"
@@ -1340,17 +1576,45 @@ mdast-util-to-hast@^13.0.0:
     unist-util-visit "^5.0.0"
     vfile "^6.0.0"
 
-mdsvex@^0.12.8:
-  version "0.12.8"
-  resolved "https://registry.yarnpkg.com/mdsvex/-/mdsvex-0.12.8.tgz#efadca2c614872c0b34d9ac6a74a71dccb69a9a0"
-  integrity sha512-v2sbRA9QWf0tpYWfREI5Kq7OqqrqoUzfmMKbgdOoWGfPDLc1JYU4EgDDF0N9WFhmjFW5agKrYwo/mDVutBKWKw==
+mdsvex@^1.2.0:
+  version "1.2.0"
+  resolved "https://registry.yarnpkg.com/mdsvex/-/mdsvex-1.2.0.tgz#9c2d5a62471a3121d3ca74534c83be34bf68d16c"
+  integrity sha512-zlwLAi5hrc5P623n0R4DLF1L++LXCEye32vmMbjO8NmgfIC2Txm5rpB8gLBNL61u+Ysz9IytRs9zxf+vDl5dDA==
   dependencies:
-    "@types/mdast" "^4.0.4"
-    "@types/unist" "^2.0.3"
-    prism-svelte "^0.4.7"
-    prismjs "^1.17.1"
-    unist-util-visit "^2.0.1"
-    vfile-message "^2.0.4"
+    "@ampproject/remapping" "^2.3.0"
+    "@mdsvex/parse" "1.2.0"
+    "@mdsvex/render" "1.2.0"
+    "@twinkleplop/annotation" "^0.1.10"
+    "@twinkleplop/bash" "^0.1.10"
+    "@twinkleplop/c" "^0.2.4"
+    "@twinkleplop/core" "^0.4.1"
+    "@twinkleplop/cpp" "^0.2.4"
+    "@twinkleplop/css" "^0.1.10"
+    "@twinkleplop/diff" "^0.1.10"
+    "@twinkleplop/dockerfile" "^0.2.4"
+    "@twinkleplop/dotenv" "^0.1.10"
+    "@twinkleplop/go" "^0.1.10"
+    "@twinkleplop/graphql" "^0.2.4"
+    "@twinkleplop/html" "^0.1.10"
+    "@twinkleplop/http" "^0.1.10"
+    "@twinkleplop/ini" "^0.1.10"
+    "@twinkleplop/javascript" "^0.1.10"
+    "@twinkleplop/json" "^0.1.10"
+    "@twinkleplop/jsonc" "^0.1.7"
+    "@twinkleplop/markdown" "^0.2.4"
+    "@twinkleplop/markdown-core" "^0.3.1"
+    "@twinkleplop/powershell" "^0.2.4"
+    "@twinkleplop/python" "^0.1.10"
+    "@twinkleplop/rust" "^0.1.10"
+    "@twinkleplop/shellsession" "^0.1.10"
+    "@twinkleplop/sql" "^0.1.10"
+    "@twinkleplop/svelte" "^0.1.10"
+    "@twinkleplop/toml" "^0.1.10"
+    "@twinkleplop/tsx" "^0.1.10"
+    "@twinkleplop/typescript" "^0.1.10"
+    "@twinkleplop/yaml" "^0.1.10"
+    es-module-lexer "^1.6.0"
+    temml "^0.14.0"
 
 micromark-util-character@^2.0.0:
   version "2.1.1"
@@ -1521,16 +1785,6 @@ prelude-ls@^1.2.1:
   version "1.2.1"
   resolved "https://registry.npmjs.org/prelude-ls/-/prelude-ls-1.2.1.tgz"
   integrity sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==
-
-prism-svelte@^0.4.7:
-  version "0.4.7"
-  resolved "https://registry.npmjs.org/prism-svelte/-/prism-svelte-0.4.7.tgz"
-  integrity sha512-yABh19CYbM24V7aS7TuPYRNMqthxwbvx6FF/Rw920YbyBWO3tnyPIqRMgHuSVsLmuHkkBS1Akyof463FVdkeDQ==
-
-prismjs@^1.17.1:
-  version "1.30.0"
-  resolved "https://registry.npmjs.org/prismjs/-/prismjs-1.30.0.tgz"
-  integrity sha512-DEvV2ZF2r2/63V+tK8hQvrR2ZGn10srHbXviTlcv7Kpzw8jWiNTqbVgjO3IY8RxrrOUF8VPMQQFysYYYv0YZxw==
 
 property-information@^7.0.0:
   version "7.2.0"
@@ -1735,6 +1989,11 @@ tapable@^2.3.3:
   resolved "https://registry.yarnpkg.com/tapable/-/tapable-2.3.3.tgz#5da7c9992c46038221267985ab28421a8879f160"
   integrity sha512-uxc/zpqFg6x7C8vOE7lh6Lbda8eEL9zmVm/PLeTPBRhh1xCgdWaQ+J1CUieGpIfm2HdtsUpRv+HshiasBMcc6A==
 
+temml@^0.14.0:
+  version "0.14.0"
+  resolved "https://registry.yarnpkg.com/temml/-/temml-0.14.0.tgz#4abce2e8e29b8c48ce4c67183a0e4d7f149d6dd4"
+  integrity sha512-tz1LW/5IZpThK8c7ZpdTSH/n56eAj+ThirLieErtKxYC3EKCIiB4sKdRUehAgH+fQmvIKqMfP3gqTLBdLpy9zw==
+
 tinyglobby@^0.2.15, tinyglobby@^0.2.17:
   version "0.2.17"
   resolved "https://registry.yarnpkg.com/tinyglobby/-/tinyglobby-0.2.17.tgz#562a9a6c9eb2b3b123d39719f9af5bb44fcd7631"
@@ -1790,11 +2049,6 @@ undici-types@~8.9.0:
   resolved "https://registry.yarnpkg.com/undici-types/-/undici-types-8.9.0.tgz#e240d97c8b5d85e5347ce73d25865c7906c1ec9f"
   integrity sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==
 
-unist-util-is@^4.0.0:
-  version "4.1.0"
-  resolved "https://registry.npmjs.org/unist-util-is/-/unist-util-is-4.1.0.tgz"
-  integrity sha512-ZOQSsnce92GrxSqlnEEseX0gi7GH9zTJZ0p9dtu87WRb/37mMPO2Ilx1s/t9vBHrFhbgweUwb+t7cIn5dxPhZg==
-
 unist-util-is@^6.0.0:
   version "6.0.1"
   resolved "https://registry.npmjs.org/unist-util-is/-/unist-util-is-6.0.1.tgz"
@@ -1809,27 +2063,12 @@ unist-util-position@^5.0.0:
   dependencies:
     "@types/unist" "^3.0.0"
 
-unist-util-stringify-position@^2.0.0:
-  version "2.0.3"
-  resolved "https://registry.npmjs.org/unist-util-stringify-position/-/unist-util-stringify-position-2.0.3.tgz"
-  integrity sha512-3faScn5I+hy9VleOq/qNbAd6pAx7iH5jYBMS9I1HgQVijz/4mv5Bvw5iw1sC/90CODiKo81G/ps8AJrISn687g==
-  dependencies:
-    "@types/unist" "^2.0.2"
-
 unist-util-stringify-position@^4.0.0:
   version "4.0.0"
   resolved "https://registry.npmjs.org/unist-util-stringify-position/-/unist-util-stringify-position-4.0.0.tgz"
   integrity sha512-0ASV06AAoKCDkS2+xw5RXJywruurpbC4JZSm7nr7MOt1ojAzvyyaO+UxZf18j8FCF6kmzCZKcAgN/yu2gm2XgQ==
   dependencies:
     "@types/unist" "^3.0.0"
-
-unist-util-visit-parents@^3.0.0:
-  version "3.1.1"
-  resolved "https://registry.npmjs.org/unist-util-visit-parents/-/unist-util-visit-parents-3.1.1.tgz"
-  integrity sha512-1KROIZWo6bcMrZEwiH2UrXDyalAa0uqzWCxCJj6lPOvTve2WkfgCytoDTPaMnodXh1WrXOq0haVYHj99ynJlsg==
-  dependencies:
-    "@types/unist" "^2.0.0"
-    unist-util-is "^4.0.0"
 
 unist-util-visit-parents@^6.0.0:
   version "6.0.2"
@@ -1838,15 +2077,6 @@ unist-util-visit-parents@^6.0.0:
   dependencies:
     "@types/unist" "^3.0.0"
     unist-util-is "^6.0.0"
-
-unist-util-visit@^2.0.1:
-  version "2.0.3"
-  resolved "https://registry.npmjs.org/unist-util-visit/-/unist-util-visit-2.0.3.tgz"
-  integrity sha512-iJ4/RczbJMkD0712mGktuGpm/U4By4FfDonL7N/9tATGIF4imikjOuagyMY53tnZq3NP6BcmlrHhEKAfGWjh7Q==
-  dependencies:
-    "@types/unist" "^2.0.0"
-    unist-util-is "^4.0.0"
-    unist-util-visit-parents "^3.0.0"
 
 unist-util-visit@^5.0.0:
   version "5.1.0"
@@ -1868,14 +2098,6 @@ util-deprecate@^1.0.2:
   version "1.0.2"
   resolved "https://registry.npmjs.org/util-deprecate/-/util-deprecate-1.0.2.tgz"
   integrity sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==
-
-vfile-message@^2.0.4:
-  version "2.0.4"
-  resolved "https://registry.npmjs.org/vfile-message/-/vfile-message-2.0.4.tgz"
-  integrity sha512-DjssxRGkMvifUOJre00juHoP9DPWuzjxKuMDrhNbk2TdaYYBNMStsNhEOt3idrtI12VQYM/1+iM0KOzXi4pxwQ==
-  dependencies:
-    "@types/unist" "^2.0.0"
-    unist-util-stringify-position "^2.0.0"
 
 vfile-message@^4.0.0:
   version "4.0.3"
